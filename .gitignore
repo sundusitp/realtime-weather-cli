@@ -1,0 +1,20 @@
+# .gitignore
+# ไฟล์สำหรับซ่อน API Key และไฟล์ขยะต่างๆ
+
+# 1. ไฟล์ความลับส่วนตัว
+config.py
+
+# 2. Python environments และไฟล์ชั่วคราว
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+*.so
+venv/
+env/
+
+# 3. ระบบปฏิบัติการและ IDE
+.DS_Store
+.vscode/
+Thumbs.db
